@@ -1,0 +1,76 @@
+{
+    "bigsky": [
+        {
+            "name":"Bobcats",
+            "school":"Montana State University",
+            "logo":"images/logos/montana_state.png",
+            "logo_alt":"Bobcats logo"
+        },
+        {
+            "name":"Grizzlies",
+            "school":"University of Montana",
+            "logo":"images/logos/montana.png",
+            "logo_alt":"Grizzlies logo"
+        },
+        {
+            "name":"Eagles",
+            "school":"Eastern Washington University",
+            "logo":"images/logos/eastern_wa.png",
+            "logo_alt":"Eagles logo"
+        },
+        {
+            "name":"Aggies",
+            "school":"University of California, Davis",
+            "logo":"images/logos/uc_davis.png",
+            "logo_alt":"Aggies logo"
+        },
+        {
+            "name":"Wildcats",
+            "school":"Weber State University",
+            "logo":"images/logos/weber_state.png",
+            "logo_alt":"Wildcats logo"
+        },
+        {
+            "name":"Vandals",
+            "school":"University of Idaho",
+            "logo":"images/logos/idaho.png",
+            "logo_alt":"Vandals logo"
+        },
+        {
+            "name":"Vikings",
+            "school":"Portland State University",
+            "logo":"images/logos/portland_state.png",
+            "logo_alt":"Vikings logo"
+        },
+        {
+            "name":"Hornets",
+            "school":"Sacramento State University",
+            "logo":"images/logos/sacramento_st.png",
+            "logo_alt":"Hornets logo"
+        },
+        {
+            "name":"Bears",
+            "school":"University of Northern Colorado",
+            "logo":"images/logos/northern_co.png",
+            "logo_alt":"Bears logo"
+        },
+        {
+            "name":"Mustangs",
+            "school":"California Polytechnic State University",
+            "logo":"images/logos/cal_poly.png",
+            "logo_alt":"Mustangs logo"
+        },
+        {
+            "name":"Lumberjacks",
+            "school":"Northern Arizona University",
+            "logo":"images/logos/northern_az.png",
+            "logo_alt":"Lumberjacks logo"
+        },
+        {
+            "name":"Bengals",
+            "school":"Idaho State University",
+            "logo":"images/logos/idaho_state.png",
+            "logo_alt":"Bengals logo"
+        }
+    ]
+}

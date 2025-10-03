@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--open this XML file in a browswer-->
+<bigsky>
+    <team>
+        <name>Bobcats</name>
+        <school>Montana State University</school>
+        <logo href="images/logos/montana_state.png" alt="Bobcats logo" />
+    </team>
+    <team>
+        <name>Grizzlies</name>
+        <school>University of Montana</school>
+        <logo href="images/logos/montana.png" alt="Grizzlies logo" />
+    </team>
+    <team>
+        <name>Eagles</name>
+        <school>Eastern Washington University</school>
+        <logo href="images/logos/eastern_wa.png" alt="Eagles logo" />
+    </team>
+    <team>
+        <name>Aggies</name>
+        <school>University of California, Davis</school>
+        <logo href="images/logos/uc_davis.png" alt="Aggies logo" />
+    </team>
+    <team>
+        <name>Wildcats</name>
+        <school>Weber State University</school>
+        <logo href="images/logos/weber_state.png" alt="Wildcats logo" />
+    </team>
+    <team>
+        <name>Vandals</name>
+        <school>University of Idaho</school>
+        <logo href="images/logos/idaho.png" alt="Vandals logo" />
+    </team>
+    <team>
+        <name>Vikings</name>
+        <school>Portland State University</school>
+        <logo href="images/logos/portland_state.png" alt="Vikings logo" />
+    </team>
+    <team>
+        <name>Hornets</name>
+        <school>Sacramento State University</school>
+        <logo href="images/logos/sacramento_st.png" alt="Hornets logo" />
+    </team>
+    <team>
+        <name>Bears</name>
+        <school>University of Northern Colorado</school>
+        <logo href="images/logos/northern_co.png" alt="Bears logo" />
+    </team>
+    <team>
+        <name>Mustangs</name>
+        <school>California Polytechnic State University</school>
+        <logo href="images/logos/cal_poly.png" alt="Mustangs logo" />
+    </team>
+    <team>
+        <name>Lumberjacks</name>
+        <school>Northern Arizona University</school>
+        <logo href="images/logos/northern_az.png" alt="Lumberjacks logo" />
+    </team>
+    <team>
+        <name>Bengals</name>
+        <school>Idaho State University</school>
+        <logo href="images/logos/idaho_state.png" alt="Bengals logo" />
+    </team>
+</bigsky>

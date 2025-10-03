@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+    <meta charset="utf-8">
+    <title>ASYNC Example</title>
+    <style>
+        table {
+            border: 1px solid gray;
+            border-collapse: collapse;
+        }
+
+        td {
+            padding: 0 10px;
+            border: 1px solid gray;
+        }
+         #filterResult {
+             color: rgb(32, 76, 121);
+             font-family: Arial, Helvetica, sans-serif;
+             font-size: 1.2em;
+         }
+    </style>
+    <!-- <script src="football_ajax_json.js" defer></script> -->
+     <script src="football_fetch_json.js" defer></script>
+
+</head>
+
+<body>
+    <p>School name: <input type="text" id="txt1" onkeyup="filterSchool(this.value)"></p>
+    <ol id="filterResult"></ol>
+
+    <table>
+        <caption>Big Sky Conference Football</caption>
+        <tr>
+            <th>Team</th>
+            <th>School</th>
+            <th>Logo</th>
+        </tr>
+        <tbody id="leaderboard">
+            <!-- script fills this -->
+        </tbody>
+    </table>
+
+</body>
+
+</html>
